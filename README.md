@@ -175,6 +175,12 @@ described in:
 > Treatment Infrastructure. *American Journal of Data Science and Analytics*,
 > 7(6), 156–181.
 
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
