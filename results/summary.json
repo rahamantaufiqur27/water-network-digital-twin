@@ -1,0 +1,185 @@
+{
+  "network": "Net3",
+  "pipes": 117,
+  "population": 78832.0,
+  "baseline_service": 1.0,
+  "single_pipe_failures": {
+    "pipes_with_material_loss": 30,
+    "pipes_with_no_effect": 87,
+    "worst": [
+      {
+        "pipe": "60",
+        "diameter_m": 0.6096,
+        "mean_flow_m3s": 0.582,
+        "is_bridge": true,
+        "service_lost": 0.614,
+        "people_affected": 78832.0
+      },
+      {
+        "pipe": "329",
+        "diameter_m": 0.762,
+        "mean_flow_m3s": 0.582,
+        "is_bridge": true,
+        "service_lost": 0.614,
+        "people_affected": 78832.0
+      },
+      {
+        "pipe": "125",
+        "diameter_m": 0.762,
+        "mean_flow_m3s": 0.5082,
+        "is_bridge": true,
+        "service_lost": 0.507,
+        "people_affected": 70236.0
+      },
+      {
+        "pipe": "233",
+        "diameter_m": 0.6096,
+        "mean_flow_m3s": 0.2845,
+        "is_bridge": true,
+        "service_lost": 0.4121,
+        "people_affected": 32486.0
+      },
+      {
+        "pipe": "189",
+        "diameter_m": 0.762,
+        "mean_flow_m3s": 0.3038,
+        "is_bridge": false,
+        "service_lost": 0.2024,
+        "people_affected": 38935.0
+      },
+      {
+        "pipe": "229",
+        "diameter_m": 0.6096,
+        "mean_flow_m3s": 0.3038,
+        "is_bridge": false,
+        "service_lost": 0.2024,
+        "people_affected": 38935.0
+      },
+      {
+        "pipe": "173",
+        "diameter_m": 0.762,
+        "mean_flow_m3s": 0.4242,
+        "is_bridge": false,
+        "service_lost": 0.1584,
+        "people_affected": 55310.0
+      },
+      {
+        "pipe": "193",
+        "diameter_m": 0.6096,
+        "mean_flow_m3s": 0.1083,
+        "is_bridge": true,
+        "service_lost": 0.1568,
+        "people_affected": 12371.0
+      }
+    ],
+    "bridges": 30,
+    "bridges_with_material_loss": 20,
+    "share_of_total_loss_from_top_3": 0.45540548805149295
+  },
+  "rules": [
+    {
+      "rule": "largest diameter",
+      "found_in_top": 6,
+      "of": 10,
+      "spearman": 0.396
+    },
+    {
+      "rule": "highest normal flow",
+      "found_in_top": 6,
+      "of": 10,
+      "spearman": 0.256
+    },
+    {
+      "rule": "bridge, then flow",
+      "found_in_top": 5,
+      "of": 10,
+      "spearman": 0.618
+    },
+    {
+      "rule": "bridge, then diameter",
+      "found_in_top": 5,
+      "of": 10,
+      "spearman": 0.619
+    }
+  ],
+  "all_pumps_out_72h": {
+    "service": 0.10619189710413211,
+    "people_affected": 78832.0
+  },
+  "source_outage_72h": {
+    "River cut off": {
+      "service": 0.34579718946954874,
+      "people_affected": 78832.0,
+      "hours_of_full_service": 11.0,
+      "service_in_final_hour": 0.0
+    },
+    "Lake cut off": {
+      "service": 1.0,
+      "people_affected": 0.0,
+      "hours_of_full_service": null,
+      "service_in_final_hour": 1.0
+    },
+    "all sources cut off": {
+      "service": 0.10619189709608633,
+      "people_affected": 78832.0,
+      "hours_of_full_service": 7.0,
+      "service_in_final_hour": 0.0
+    }
+  },
+  "demand_surge": [
+    {
+      "factor": 1.0,
+      "service": 1.0,
+      "people_affected": 0.0,
+      "min_pressure_m": 27.230930341506483
+    },
+    {
+      "factor": 1.1,
+      "service": 1.0,
+      "people_affected": 0.0,
+      "min_pressure_m": 26.497430368442828
+    },
+    {
+      "factor": 1.2,
+      "service": 1.0,
+      "people_affected": 0.0,
+      "min_pressure_m": 24.01980117913542
+    },
+    {
+      "factor": 1.3,
+      "service": 1.0,
+      "people_affected": 0.0,
+      "min_pressure_m": 21.435545775816344
+    },
+    {
+      "factor": 1.4,
+      "service": 0.9997527075214571,
+      "people_affected": 0.0,
+      "min_pressure_m": 19.710770144696077
+    },
+    {
+      "factor": 1.5,
+      "service": 0.9986721046000864,
+      "people_affected": 0.0,
+      "min_pressure_m": 11.445409367306718
+    },
+    {
+      "factor": 1.75,
+      "service": 0.9515018184625785,
+      "people_affected": 12049.0,
+      "min_pressure_m": -1.6906213212494983
+    },
+    {
+      "factor": 2.0,
+      "service": 0.8693549946064706,
+      "people_affected": 67106.0,
+      "min_pressure_m": -3.75144316571253
+    }
+  ],
+  "worst_pipe_with_surge": {
+    "pipe": "60",
+    "demand_factor": 1.5,
+    "service": 0.2763060024451333,
+    "people_affected": 78832.0
+  }
+}
